@@ -1,0 +1,13 @@
+# What the IDE reads to decide whether to load this plugin, and how to list it in
+# Settings > Plugins. It is read without running any of the plugin's code, so it has to agree
+# with what the entry point actually registers.
+[plugin]
+id = "dev.zev.codeassist.git"
+name = "Git Agent"
+version = "1.0.0"
+# Must equal the IDE's PLUGIN_API_VERSION, or the plugin is rejected with that reason.
+apiVersion = 4
+description = "GitHub via JGit: status, selected commits, confirmed push and fast-forward pull. Android only."
+entryPoints = ["com.zev.gitagent.GitAgentPlugin"]
+uiEntryPoints = ["com.zev.gitagent.GitAgentPlugin"]
+capabilities = ["ui.action", "ui.settingsPage", "ui.overlay", "fs.read", "fs.write", "net"]
